@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.24 — 2026-12-05
+
+Pin the okf-graph-eng parser fix. No plugin is added or removed.
+
+- Pin **okf-graph-eng 0.8.5**. Indented keys inside a nested frontmatter map (`input_schema:` / `  type: object`) no longer overwrite top-level keys such as `type`; strict validate stopped failing on AGER Tool pages. Regression test included.
+  - Merge: [okf-plugin#79](https://github.com/SpillwaveSolutions/okf-plugin/pull/79)
+- Catalog metadata **0.4.24**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.23 — 2026-12-05
 
 Pin the retrieval-lab releases. No plugin is added or removed. Each release's
