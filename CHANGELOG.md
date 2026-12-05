@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.4.23 — 2026-12-05
+
+Pin the retrieval-lab releases. No plugin is added or removed. Each release's
+notes document the improvement and how it was measured (frozen questions,
+blind judge, before/after scores, tokens, cost).
+
+- Pin **system-architecture-capture 0.6.0**. Code retrieval core: Python module pages carry code, constants and two-level Used-by; BM25 + identifier search with best-section reads; a measured reader loop. On frozen skilz-cli questions, held-out judged accuracy 0.25 -> 0.944.
+  - Merge: [system-architecture-capture#52](https://github.com/SpillwaveSolutions/system-architecture-capture/pull/52)
+- Pin **project-knowledge-capture 0.10.2**. Nested `rel:` maps are read as typed edges.
+  - Merge: [project-knowledge-capture#92](https://github.com/SpillwaveSolutions/project-knowledge-capture/pull/92)
+- Pin **okf-graph-eng 0.8.4**. `okf-graph.py` parses nested `rel:` maps into typed edges.
+  - Merge: [okf-plugin#78](https://github.com/SpillwaveSolutions/okf-plugin/pull/78)
+- Pin **research-knowledge-capture 0.3.0**. Answers come from archived dump sections, selected per report, with a retriever rung for them.
+  - Merge: [research-knowledge-capture#50](https://github.com/SpillwaveSolutions/research-knowledge-capture/pull/50)
+- Catalog metadata **0.4.23**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.22 — 2026-11-10
 
 Pin the WikiTicket install-path release. No plugin is added or removed.

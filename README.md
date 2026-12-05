@@ -49,16 +49,16 @@ skilz install SpillwaveSolutions/content-media
 
 Claude Code caches the marketplace snapshot. `/plugin` **Available** can lag GitHub, and **In use** stays on the version you originally installed until you update.
 
-After this catalog (`0.4.22`) the foundation **Available** pins are:
+After this catalog (`0.4.23`) the foundation **Available** pins are:
 
 | Pack | Pin |
 |------|-----|
 | `second-brain-core` | **0.3.8** |
-| `okf-graph-eng` | **0.8.3** |
-| `project-knowledge-capture` | **0.10.1** |
-| `system-architecture-capture` | **0.5.7** |
+| `okf-graph-eng` | **0.8.4** |
+| `project-knowledge-capture` | **0.10.2** |
+| `system-architecture-capture` | **0.6.0** |
 | `data-engineering-knowledge-capture` | **0.5.3** |
-| `research-knowledge-capture` | **0.2.11** |
+| `research-knowledge-capture` | **0.3.0** |
 | `okf-agent-graph` | **0.8.1** |
 | `okf-time-series` | **0.3.3** |
 | `okf-pointers` | **0.2.0** |
@@ -137,11 +137,11 @@ Install the engineering substrate the same way as a job pack. These pins are the
 | Plugin | Repo | Pin |
 |--------|------|-----|
 | `second-brain-core` | [second-brain-core](https://github.com/SpillwaveSolutions/second-brain-core) | **0.3.8** |
-| `okf-graph-eng` | [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) | **0.8.3** |
-| `project-knowledge-capture` | [project-knowledge-capture](https://github.com/SpillwaveSolutions/project-knowledge-capture) | **0.10.1** |
-| `system-architecture-capture` | [system-architecture-capture](https://github.com/SpillwaveSolutions/system-architecture-capture) | **0.5.7** |
+| `okf-graph-eng` | [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) | **0.8.4** |
+| `project-knowledge-capture` | [project-knowledge-capture](https://github.com/SpillwaveSolutions/project-knowledge-capture) | **0.10.2** |
+| `system-architecture-capture` | [system-architecture-capture](https://github.com/SpillwaveSolutions/system-architecture-capture) | **0.6.0** |
 | `data-engineering-knowledge-capture` | [data-engineering-knowledge-capture](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture) | **0.5.3** |
-| `research-knowledge-capture` | [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) | **0.2.11** |
+| `research-knowledge-capture` | [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) | **0.3.0** |
 | `okf-agent-graph` | [okf-agent-graph](https://github.com/SpillwaveSolutions/okf-agent-graph) | **0.8.1** |
 | `worklog` | [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd) | **0.24.13** |
 | `okf-time-series` | [okf-time-series](https://github.com/SpillwaveSolutions/okf-time-series) | **0.3.3** |
