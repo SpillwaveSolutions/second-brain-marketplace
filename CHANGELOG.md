@@ -12,6 +12,8 @@ blind judge, before/after scores, tokens, cost).
   - Merge: [project-knowledge-capture#92](https://github.com/SpillwaveSolutions/project-knowledge-capture/pull/92)
 - Pin **okf-graph-eng 0.8.4**. `okf-graph.py` parses nested `rel:` maps into typed edges.
   - Merge: [okf-plugin#78](https://github.com/SpillwaveSolutions/okf-plugin/pull/78)
+- Pin **research-knowledge-capture 0.3.0**. Answers come from archived dump sections, selected per report, with a retriever rung for them.
+  - Merge: [research-knowledge-capture#50](https://github.com/SpillwaveSolutions/research-knowledge-capture/pull/50)
 - Catalog metadata **0.4.23**. Root and `.claude-plugin/marketplace.json` stay in sync.
 
 ## 0.4.22 — 2026-11-10
