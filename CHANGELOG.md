@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.25 — 2026-12-05
+
+Pin the RKC agree/differ release. No plugin is added or removed.
+
+- Pin **research-knowledge-capture 0.3.1**. Questions about where sources agree or differ now retrieve both sides; judged 0.75 -> 1.00 on disagreement questions, sealed holdout 0.881 -> 0.952.
+  - Merge: [research-knowledge-capture#51](https://github.com/SpillwaveSolutions/research-knowledge-capture/pull/51)
+- Catalog metadata **0.4.25**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.24 — 2026-12-05
 
 Pin the okf-graph-eng parser fix. No plugin is added or removed.
