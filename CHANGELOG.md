@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.26 — 2026-12-06
+
+Pin the RKC follow-up reader release. No plugin is added or removed.
+
+- Pin **research-knowledge-capture 0.3.2**. The research retriever adds a follow-up reader: when the first read is thin, a Haiku pass reads what came back and runs targeted follow-up searches. On 31 judged questions it fired on 6 and recovered the one report value a single read missed; sealed questions held within one question of 0.3.1.
+  - Merge: [research-knowledge-capture#52](https://github.com/SpillwaveSolutions/research-knowledge-capture/pull/52)
+- Catalog metadata **0.4.26**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.25 — 2026-12-05
 
 Pin the RKC agree/differ release. No plugin is added or removed.
