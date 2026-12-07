@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.27 — 2026-12-07
+
+Pin the PKC retrieval release. No plugin is added or removed.
+
+- Pin **project-knowledge-capture 0.11.0**. Opt-in `pkc_search --rank bm25` with a low-weight keyword field (0.25) built from the schema (types, people, dates, ids, status, systems, rel names), `--exclude` for already-read hits, and a follow-up reader in the knowledge retriever: when the first read is thin, a Haiku pass runs targeted follow-up searches. On a frozen private PKC question set with a blind Sonnet judge, held-out accuracy went 0.893 -> 0.964 with follow-ups at about the same tokens. Also fixes a search crash on descriptions containing `: `.
+  - Merge: [project-knowledge-capture#93](https://github.com/SpillwaveSolutions/project-knowledge-capture/pull/93)
+- Catalog metadata **0.4.27**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.26 — 2026-12-06
 
 Pin the RKC follow-up reader release. No plugin is added or removed.
