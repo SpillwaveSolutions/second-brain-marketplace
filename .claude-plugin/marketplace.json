@@ -7,14 +7,14 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.27"
+    "version": "0.4.28"
   },
   "plugins": [
     {
       "name": "second-brain-core",
       "source": {"source": "github", "repo": "SpillwaveSolutions/second-brain-core"},
       "description": "Shared OKF schemas, typed edges, deterministic write helpers, ContextPack engine, and a fail-closed 1/4-window token budget.",
-      "version": "0.3.8",
+      "version": "0.4.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/second-brain-core",
       "repository": "https://github.com/SpillwaveSolutions/second-brain-core",
@@ -122,7 +122,7 @@
       "name": "okf-graph-eng",
       "source": {"source": "github", "repo": "SpillwaveSolutions/okf-plugin"},
       "description": "OKF graph engine. Owns Catalog and ContextPack only. Domain nouns live in PKC / SAC / DEKC / AGER. Fail-closed PostToolUse validate.",
-      "version": "0.8.5",
+      "version": "0.9.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/okf-plugin",
       "repository": "https://github.com/SpillwaveSolutions/okf-plugin",
@@ -134,7 +134,7 @@
       "name": "project-knowledge-capture",
       "source": {"source": "github", "repo": "SpillwaveSolutions/project-knowledge-capture"},
       "description": "Project Knowledge Capture. The why second brain: meetings, decisions, TicketLink / WikiTicket work types. Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/project-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/project-knowledge-capture",
@@ -146,7 +146,7 @@
       "name": "system-architecture-capture",
       "source": {"source": "github", "repo": "SpillwaveSolutions/system-architecture-capture"},
       "description": "System Architecture Capture. The what-is-running second brain (139 architecture/runtime nouns). Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/system-architecture-capture",
       "repository": "https://github.com/SpillwaveSolutions/system-architecture-capture",
@@ -170,7 +170,7 @@
       "name": "research-knowledge-capture",
       "source": {"source": "github", "repo": "SpillwaveSolutions/research-knowledge-capture"},
       "description": "Research Knowledge Capture (RKC). Layer 0 research second brain: areas, subjects, ResearchQuestion, Claim, Evidence, Finding. Query-time research-retriever returns a summary card only. Fail-closed ContextPack.",
-      "version": "0.3.2",
+      "version": "0.4.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/research-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/research-knowledge-capture",
