@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.28 — 2026-12-08
+
+Pin the coordinated OKF v0.3 releases. No plugin is added or removed. Each
+release's notes say what OKF v0.3 changes for users and how it was checked
+(one-pass migration tests, retrieval before and after, 13 Tech Council
+rounds, a live repair of a private brain, and the derived-ranking lab check).
+
+- Pin **second-brain-core 0.4.0**. OKF v0.3 trust tiers, lifecycle words, typed edges in the body, `x-` keys, and the one-pass `okf_migrate.py` with a startup offer. `OKF_RANK=derived` ships off.
+  - Merge: [second-brain-core#27](https://github.com/SpillwaveSolutions/second-brain-core/pull/27)
+- Pin **okf-graph-eng 0.9.0**. OKF v0.3 trust tiers in `okf-graph.py`, body-link check for typed edges, and v0.3 schema shapes. `OKF_RANK=derived` ships off.
+  - Merge: [okf-plugin#84](https://github.com/SpillwaveSolutions/okf-plugin/pull/84)
+- Pin **project-knowledge-capture 0.12.0**. OKF v0.3 trust shapes in `write_concept`, and every report reads a migrated bundle.
+  - Merge: [project-knowledge-capture#97](https://github.com/SpillwaveSolutions/project-knowledge-capture/pull/97)
+- Pin **system-architecture-capture 0.7.0**. YAML-safe frontmatter quoting, OKF v0.3 trust shapes, and OKF's own v0.3 validator in CI.
+  - Merge: [system-architecture-capture#56](https://github.com/SpillwaveSolutions/system-architecture-capture/pull/56)
+- Pin **research-knowledge-capture 0.4.0**. OKF v0.3 trust tiers, lifecycle words, and typed edges mirrored in the body. `OKF_RANK=derived` ships off.
+  - Merge: [research-knowledge-capture#58](https://github.com/SpillwaveSolutions/research-knowledge-capture/pull/58)
+- Catalog metadata **0.4.28**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.27 — 2026-12-07
 
 Pin the PKC retrieval release. No plugin is added or removed.
