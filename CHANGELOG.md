@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.4.29 — 2026-12-10
+
+Pin the DEKC OKF v0.3 release. No plugin is added or removed.
+
+- Pin **data-engineering-knowledge-capture 0.6.0**. OKF v0.3 on second-brain-core 0.4.0: every writer stores v0.3 trust shapes (`generated: {by, at}`, `verified` events by `dekc-evidence/1`, never `human:`), lifecycle words, and typed edges mirrored in the body. `/dekc-migrate` runs the DEKC pass plus Core's one-pass migration and declares `okf_version: "0.3"` only after strict validation, with a SessionStart offer. The sample migrates to 0 validator errors and 0 warnings (was 33 and 246); search, lineage and packs return the same results and ranking before and after.
+  - Merge: [data-engineering-knowledge-capture#60](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture/pull/60)
+  - Release: [v0.6.0](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture/releases/tag/v0.6.0)
+  - Migration fixes before the tag: [data-engineering-knowledge-capture#62](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture/pull/62). `declare` fails closed on a failed or inconsistent shared plan, and legacy frontmatter is checked against the YAML source text so no wrapped or nested text is lost.
+  - Source pinned to tag `v0.6.0` at commit `b2635e9513de8f25a01ae28cd5579953ba4a9ad4`, so installs no longer resolve DEKC from `main`.
+- Catalog metadata **0.4.29**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.28 — 2026-12-08
 
 Pin the coordinated OKF v0.3 releases. No plugin is added or removed. Each
