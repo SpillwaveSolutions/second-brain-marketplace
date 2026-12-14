@@ -7,12 +7,12 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.29"
+    "version": "0.4.30"
   },
   "plugins": [
     {
       "name": "second-brain-core",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/second-brain-core"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/second-brain-core", "ref": "v0.4.0", "sha": "0c45aece1e95bbcacb667bf9c5e8f3f1731fe851"},
       "description": "Shared OKF schemas, typed edges, deterministic write helpers, ContextPack engine, and a fail-closed 1/4-window token budget.",
       "version": "0.4.0",
       "author": {"name": "Rick Hightower"},
@@ -120,7 +120,7 @@
     },
     {
       "name": "okf-graph-eng",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/okf-plugin"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/okf-plugin", "ref": "v0.9.0", "sha": "8aeb498ac8fc145a363bd5e2f80628620ecd41b8"},
       "description": "OKF graph engine. Owns Catalog and ContextPack only. Domain nouns live in PKC / SAC / DEKC / AGER. Fail-closed PostToolUse validate.",
       "version": "0.9.0",
       "author": {"name": "Rick Hightower"},
@@ -132,7 +132,7 @@
     },
     {
       "name": "project-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/project-knowledge-capture"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/project-knowledge-capture", "ref": "v0.12.0", "sha": "e470fbf222b7226a891fb7a224b1ed3017b13266"},
       "description": "Project Knowledge Capture. The why second brain: meetings, decisions, TicketLink / WikiTicket work types. Fail-closed 1/4-window ContextPack token budget.",
       "version": "0.12.0",
       "author": {"name": "Rick Hightower"},
@@ -144,7 +144,7 @@
     },
     {
       "name": "system-architecture-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/system-architecture-capture"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/system-architecture-capture", "ref": "v0.7.0", "sha": "eafa147cd9916aa01f491fd51cdf9d3c8459e055"},
       "description": "System Architecture Capture. The what-is-running second brain (139 architecture/runtime nouns). Fail-closed 1/4-window ContextPack token budget.",
       "version": "0.7.0",
       "author": {"name": "Rick Hightower"},
@@ -168,7 +168,7 @@
     },
     {
       "name": "research-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/research-knowledge-capture"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/research-knowledge-capture", "ref": "v0.4.0", "sha": "0f744260a8e672b8d4e5629ace2f80d87e7db77a"},
       "description": "Research Knowledge Capture (RKC). Layer 0 research second brain: areas, subjects, ResearchQuestion, Claim, Evidence, Finding. Query-time research-retriever returns a summary card only. Fail-closed ContextPack.",
       "version": "0.4.0",
       "author": {"name": "Rick Hightower"},
@@ -194,7 +194,7 @@
       "name": "worklog",
       "source": {"source": "github", "repo": "SpillwaveSolutions/wiki_ticket_sdd"},
       "description": "WikiTicket SDD (worklog). Visible WIP. Append-only ULID events plus fold.",
-      "version": "0.24.13",
+      "version": "0.24.14",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/wiki_ticket_sdd",
       "repository": "https://github.com/SpillwaveSolutions/wiki_ticket_sdd",
