@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.4.30 — 2026-12-14
+
+Pin released sources so installs resolve the published tag, not `main`. No plugin is added or removed. No plugin release is cut.
+
+- Pin **second-brain-core 0.4.0** source to tag `v0.4.0` at commit `0c45aece1e95bbcacb667bf9c5e8f3f1731fe851`.
+  - Release: [v0.4.0](https://github.com/SpillwaveSolutions/second-brain-core/releases/tag/v0.4.0)
+- Pin **okf-graph-eng 0.9.0** source to tag `v0.9.0` at commit `8aeb498ac8fc145a363bd5e2f80628620ecd41b8`. Latest published release of okf-plugin.
+  - Release: [v0.9.0](https://github.com/SpillwaveSolutions/okf-plugin/releases/tag/v0.9.0)
+- Pin **project-knowledge-capture 0.12.0** source to tag `v0.12.0` at commit `e470fbf222b7226a891fb7a224b1ed3017b13266`.
+  - Release: [v0.12.0](https://github.com/SpillwaveSolutions/project-knowledge-capture/releases/tag/v0.12.0)
+- Pin **system-architecture-capture 0.7.0** source to tag `v0.7.0` at commit `eafa147cd9916aa01f491fd51cdf9d3c8459e055`.
+  - Release: [v0.7.0](https://github.com/SpillwaveSolutions/system-architecture-capture/releases/tag/v0.7.0)
+- Pin **research-knowledge-capture 0.4.0** source to tag `v0.4.0` at commit `0f744260a8e672b8d4e5629ace2f80d87e7db77a`.
+  - Release: [v0.4.0](https://github.com/SpillwaveSolutions/research-knowledge-capture/releases/tag/v0.4.0)
+- Pin **worklog 0.24.14**. `worklog checkpoint` validates and appends one next action or one blocker; `doc-verify` reads citation roots from config; `worklog close` refuses a parent with open children; the roadmap resolves archived prerequisites.
+  - Release: [v0.24.14](https://github.com/SpillwaveSolutions/wiki_ticket_sdd/releases/tag/v0.24.14)
+- Catalog metadata **0.4.30**. Root and `.claude-plugin/marketplace.json` stay in sync. DEKC stays pinned at `v0.6.0` / `b2635e9513de8f25a01ae28cd5579953ba4a9ad4`.
+
 ## 0.4.29 — 2026-12-10
 
 Pin the DEKC OKF v0.3 release. No plugin is added or removed.
