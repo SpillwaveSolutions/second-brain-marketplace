@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.4.31 — 2026-12-16
+
+Pin the Dec 16 Second Brain releases. No plugin is added or removed. Each source stays pinned to its release tag and commit, so installs never resolve from `main`.
+
+- Pin **project-knowledge-capture 0.13.0**: BM25 by default, whole words, stop words, Porter2 stemming, trust and lifecycle keys no longer scored, IF-123 references kept whole, and a missing bundle is an error. Tag `v0.13.0` at `91cfcd1d49b3d55a9ed4344dbe7fdebe8b4ede54`.
+  - Release: [v0.13.0](https://github.com/SpillwaveSolutions/project-knowledge-capture/releases/tag/v0.13.0)
+- Pin **system-architecture-capture 0.8.0**: whole-word search with whole-bundle BM25 statistics, test pages out of the statistics, title weight 3, Porter2 stems counted once per query, IF-123 kept whole, and a missing bundle is an error. Tag `v0.8.0` at `94e2a70d86cc704148b3ddb1d8c365facae75db6`.
+  - Release: [v0.8.0](https://github.com/SpillwaveSolutions/system-architecture-capture/releases/tag/v0.8.0)
+- Pin **research-knowledge-capture 0.5.0**: a wrong `--root` is an error, BM25 seed search on whole words, Porter2 stemming with match-as-written, IF-123 kept whole, and ingest declares OKF v0.3 at the root. Tag `v0.5.0` at `20e9c0966c7d6085877ce700ddc9f8e398dc27c6`.
+  - Release: [v0.5.0](https://github.com/SpillwaveSolutions/research-knowledge-capture/releases/tag/v0.5.0)
+- Pin **data-engineering-knowledge-capture 0.7.0**: whole-word terms ranker stays the default with Porter2 matching and a stem-safe prefilter, BM25 is opt-in, IF-123 kept whole, and an explicit `--bundle` is searched as given. Tag `v0.7.0` at `178c24fa101cbf6a46c373bdf8a29cb3c54c541e`.
+  - Release: [v0.7.0](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture/releases/tag/v0.7.0)
+- Pin **second-brain-core 0.4.1**: `init-bundle`, the sample and the migration declare OKF v0.3 at the root (planning-board #368). Tag `v0.4.1` at `67b3a84007e9702a4057b8868d56c92b19388db9`.
+  - Release: [v0.4.1](https://github.com/SpillwaveSolutions/second-brain-core/releases/tag/v0.4.1)
+- Pin **okf-graph-eng 0.9.1**: sample-okf, the init template and the schema registry declare OKF v0.3; the Substack writer emits v0.3 (planning-board #368). Tag `v0.9.1` at `69a5348dab4a11577ed2418e71b8d57fd2d9d458`.
+  - Release: [v0.9.1](https://github.com/SpillwaveSolutions/okf-plugin/releases/tag/v0.9.1)
+- Catalog metadata **0.4.31**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The four search releases were scored before merge in the retrieval lab: each change was its own lever, scored with a $0 deterministic recall and rank check of the plugin's own search script on frozen question sets (main vs PR, each arm run twice). No LLM judge was run, so model spend was $0. Levers that scored HARM were fixed and rescored. Tech Council (Grok, Codex and Claude Opus seats) reviewed the plan and every result set; the final round passed at 75/100 with 0 blockers. Per-plugin before and after results are in each release's notes. The core and okf-graph-eng releases were checked by their new tests, CI and the OKF conformance check, and went through the #368 review rounds.
+
 ## 0.4.30 — 2026-12-14
 
 Pin released sources so installs resolve the published tag, not `main`. No plugin is added or removed. No plugin release is cut.
