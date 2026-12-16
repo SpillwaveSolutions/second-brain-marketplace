@@ -49,16 +49,16 @@ skilz install SpillwaveSolutions/content-media
 
 Claude Code caches the marketplace snapshot. `/plugin` **Available** can lag GitHub, and **In use** stays on the version you originally installed until you update.
 
-After this catalog (`0.4.30`) the foundation **Available** pins are:
+After this catalog (`0.4.31`) the foundation **Available** pins are:
 
 | Pack | Pin |
 |------|-----|
-| `second-brain-core` | **0.4.0** |
-| `okf-graph-eng` | **0.9.0** |
-| `project-knowledge-capture` | **0.12.0** |
-| `system-architecture-capture` | **0.7.0** |
-| `data-engineering-knowledge-capture` | **0.6.0** |
-| `research-knowledge-capture` | **0.4.0** |
+| `second-brain-core` | **0.4.1** |
+| `okf-graph-eng` | **0.9.1** |
+| `project-knowledge-capture` | **0.13.0** |
+| `system-architecture-capture` | **0.8.0** |
+| `data-engineering-knowledge-capture` | **0.7.0** |
+| `research-knowledge-capture` | **0.5.0** |
 | `okf-agent-graph` | **0.8.1** |
 | `okf-time-series` | **0.3.3** |
 | `okf-pointers` | **0.2.0** |

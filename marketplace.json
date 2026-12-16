@@ -7,14 +7,14 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.30"
+    "version": "0.4.31"
   },
   "plugins": [
     {
       "name": "second-brain-core",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/second-brain-core", "ref": "v0.4.0", "sha": "0c45aece1e95bbcacb667bf9c5e8f3f1731fe851"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/second-brain-core", "ref": "v0.4.1", "sha": "67b3a84007e9702a4057b8868d56c92b19388db9"},
       "description": "Shared OKF schemas, typed edges, deterministic write helpers, ContextPack engine, and a fail-closed 1/4-window token budget.",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/second-brain-core",
       "repository": "https://github.com/SpillwaveSolutions/second-brain-core",
@@ -120,9 +120,9 @@
     },
     {
       "name": "okf-graph-eng",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/okf-plugin", "ref": "v0.9.0", "sha": "8aeb498ac8fc145a363bd5e2f80628620ecd41b8"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/okf-plugin", "ref": "v0.9.1", "sha": "69a5348dab4a11577ed2418e71b8d57fd2d9d458"},
       "description": "OKF graph engine. Owns Catalog and ContextPack only. Domain nouns live in PKC / SAC / DEKC / AGER. Fail-closed PostToolUse validate.",
-      "version": "0.9.0",
+      "version": "0.9.1",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/okf-plugin",
       "repository": "https://github.com/SpillwaveSolutions/okf-plugin",
@@ -132,9 +132,9 @@
     },
     {
       "name": "project-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/project-knowledge-capture", "ref": "v0.12.0", "sha": "e470fbf222b7226a891fb7a224b1ed3017b13266"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/project-knowledge-capture", "ref": "v0.13.0", "sha": "91cfcd1d49b3d55a9ed4344dbe7fdebe8b4ede54"},
       "description": "Project Knowledge Capture. The why second brain: meetings, decisions, TicketLink / WikiTicket work types. Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/project-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/project-knowledge-capture",
@@ -144,9 +144,9 @@
     },
     {
       "name": "system-architecture-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/system-architecture-capture", "ref": "v0.7.0", "sha": "eafa147cd9916aa01f491fd51cdf9d3c8459e055"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/system-architecture-capture", "ref": "v0.8.0", "sha": "94e2a70d86cc704148b3ddb1d8c365facae75db6"},
       "description": "System Architecture Capture. The what-is-running second brain (139 architecture/runtime nouns). Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/system-architecture-capture",
       "repository": "https://github.com/SpillwaveSolutions/system-architecture-capture",
@@ -156,9 +156,9 @@
     },
     {
       "name": "data-engineering-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/data-engineering-knowledge-capture", "ref": "v0.6.0", "sha": "b2635e9513de8f25a01ae28cd5579953ba4a9ad4"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/data-engineering-knowledge-capture", "ref": "v0.7.0", "sha": "178c24fa101cbf6a46c373bdf8a29cb3c54c541e"},
       "description": "Data Engineering Knowledge Capture. The data-plane second brain (29 nouns). Data jobs are IngestionJob, not AGER Workflow. Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture",
@@ -168,9 +168,9 @@
     },
     {
       "name": "research-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/research-knowledge-capture", "ref": "v0.4.0", "sha": "0f744260a8e672b8d4e5629ace2f80d87e7db77a"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/research-knowledge-capture", "ref": "v0.5.0", "sha": "20e9c0966c7d6085877ce700ddc9f8e398dc27c6"},
       "description": "Research Knowledge Capture (RKC). Layer 0 research second brain: areas, subjects, ResearchQuestion, Claim, Evidence, Finding. Query-time research-retriever returns a summary card only. Fail-closed ContextPack.",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/research-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/research-knowledge-capture",
