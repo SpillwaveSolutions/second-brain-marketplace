@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.32 — 2026-12-21
+
+Pin data-engineering-knowledge-capture 0.8.0. No plugin is added or removed. The source stays pinned to its release tag and commit.
+
+- Pin **data-engineering-knowledge-capture 0.8.0**: the walk resolves schema-qualified SQL refs and records `derived_from` lineage from each table's own SQL, and search ranks a table page above its query and SQL siblings. Packs are larger (token mean +34% on the sealed set). Tag `v0.8.0` at `fcf45a72e3402b7518b88f0f2b553e677477cab4`.
+  - Release: [v0.8.0](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture/releases/tag/v0.8.0)
+- Catalog metadata **0.4.32**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The release was scored in the retrieval lab at $0 model spend, except Tech Council reviews. One lever at a time ran on a frozen 61-row DEV set, then on a sealed set that separate agents wrote, checked, and ran. The builder never saw a sealed row. Sealed v4 result: total 0.846 to 0.900, downstream 0.683 to 0.900, 3 rows up and 0 down. An earlier sealed set (v3) was retired because most of its queries had no hit. The scores are retrieval recall, not LLM-judged answer quality. Full method and scores are in the v0.8.0 release notes.
+
 ## 0.4.31 — 2026-12-16
 
 Pin the Dec 16 Second Brain releases. No plugin is added or removed. Each source stays pinned to its release tag and commit, so installs never resolve from `main`.
