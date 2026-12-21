@@ -7,7 +7,7 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.31"
+    "version": "0.4.32"
   },
   "plugins": [
     {
@@ -156,9 +156,9 @@
     },
     {
       "name": "data-engineering-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/data-engineering-knowledge-capture", "ref": "v0.7.0", "sha": "178c24fa101cbf6a46c373bdf8a29cb3c54c541e"},
+      "source": {"source": "github", "repo": "SpillwaveSolutions/data-engineering-knowledge-capture", "ref": "v0.8.0", "sha": "fcf45a72e3402b7518b88f0f2b553e677477cab4"},
       "description": "Data Engineering Knowledge Capture. The data-plane second brain (29 nouns). Data jobs are IngestionJob, not AGER Workflow. Fail-closed 1/4-window ContextPack token budget.",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture",
