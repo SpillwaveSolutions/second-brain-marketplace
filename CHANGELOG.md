@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.33 (2026-12-22)
+
+Add ontology-knowledge-capture 0.1.0. One plugin is added and none is removed. The source is pinned to its release tag and commit.
+
+- Add **ontology-knowledge-capture 0.1.0**: turns DEKC and PKC evidence into a reviewed, versioned OKF ontology, answers who or what a term covers for one purpose and date, and exports Turtle, OWL declarations and SHACL with receipts. Needs Python 3.11 to 3.13 with PyYAML and rdflib, which the install does not add. Tag `v0.1.0` at `b271c955cdd7b440ebb086f3143698577e5935e2`.
+  - Release: [v0.1.0](https://github.com/SpillwaveSolutions/ontology-knowledge-capture/releases/tag/v0.1.0)
+  - Known issue: Grok Build can open the skill for requests that have nothing to do with it. The release notes list the others.
+- README: the foundation table now shows the versions that the catalog pins for second-brain-core, okf-graph-eng, PKC, SAC and RKC.
+- Catalog metadata **0.4.33**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+A release check with no model cost passed on Claude Code, Codex and Grok Build. Three rounds with real models, 399 runs on synthetic data, had plans that were fixed and reviewed by the Tech Council before they ran. In the last round Claude Code and Codex each passed 39 of 39 main runs. Grok Build failed the last full test it took. The sample is small and measures no improvement. Full method and limits are in the v0.1.0 release notes.
+
 ## 0.4.32 — 2026-12-21
 
 Pin data-engineering-knowledge-capture 0.8.0. No plugin is added or removed. The source stays pinned to its release tag and commit.

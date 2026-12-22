@@ -7,7 +7,7 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.32"
+    "version": "0.4.33"
   },
   "plugins": [
     {
@@ -177,6 +177,18 @@
       "license": "MIT",
       "category": "productivity",
       "keywords": ["okf", "rkc", "foundation", "research", "claude-code", "grok-build", "codex", "cursor"]
+    },
+    {
+      "name": "ontology-knowledge-capture",
+      "source": {"source": "github", "repo": "SpillwaveSolutions/ontology-knowledge-capture", "ref": "v0.1.0", "sha": "b271c955cdd7b440ebb086f3143698577e5935e2"},
+      "description": "Ontology Knowledge Capture (ONKC). Turns DEKC and PKC evidence into a reviewed, versioned OKF ontology, answers terms for one purpose and date, and exports Turtle, OWL declarations and SHACL. First pilot release; Grok Build has a known issue.",
+      "version": "0.1.0",
+      "author": {"name": "Rick Hightower"},
+      "homepage": "https://github.com/SpillwaveSolutions/ontology-knowledge-capture",
+      "repository": "https://github.com/SpillwaveSolutions/ontology-knowledge-capture",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["okf", "onkc", "ontology", "foundation", "claude-code", "grok-build", "codex"]
     },
     {
       "name": "okf-agent-graph",
