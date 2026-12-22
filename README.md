@@ -20,6 +20,7 @@ MIT. Multi-host: **Claude Code**, **Grok Build**, **Codex**, **Cursor**, **Agent
 /plugin install system-architecture-capture@spillwave-second-brain
 /plugin install data-engineering-knowledge-capture@spillwave-second-brain
 /plugin install research-knowledge-capture@spillwave-second-brain
+/plugin install ontology-knowledge-capture@spillwave-second-brain
 /plugin install okf-agent-graph@spillwave-second-brain
 /plugin install worklog@spillwave-second-brain
 /plugin install okf-time-series@spillwave-second-brain
@@ -49,7 +50,7 @@ skilz install SpillwaveSolutions/content-media
 
 Claude Code caches the marketplace snapshot. `/plugin` **Available** can lag GitHub, and **In use** stays on the version you originally installed until you update.
 
-After this catalog (`0.4.32`) the foundation **Available** pins are:
+After this catalog (`0.4.33`) the foundation **Available** pins are:
 
 | Pack | Pin |
 |------|-----|
@@ -59,6 +60,7 @@ After this catalog (`0.4.32`) the foundation **Available** pins are:
 | `system-architecture-capture` | **0.8.0** |
 | `data-engineering-knowledge-capture` | **0.8.0** |
 | `research-knowledge-capture` | **0.5.0** |
+| `ontology-knowledge-capture` | **0.1.0** |
 | `okf-agent-graph` | **0.8.1** |
 | `okf-time-series` | **0.3.3** |
 | `okf-pointers` | **0.2.0** |
@@ -136,12 +138,13 @@ Install the engineering substrate the same way as a job pack. These pins are the
 
 | Plugin | Repo | Pin |
 |--------|------|-----|
-| `second-brain-core` | [second-brain-core](https://github.com/SpillwaveSolutions/second-brain-core) | **0.4.0** |
-| `okf-graph-eng` | [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) | **0.9.0** |
-| `project-knowledge-capture` | [project-knowledge-capture](https://github.com/SpillwaveSolutions/project-knowledge-capture) | **0.12.0** |
-| `system-architecture-capture` | [system-architecture-capture](https://github.com/SpillwaveSolutions/system-architecture-capture) | **0.7.0** |
+| `second-brain-core` | [second-brain-core](https://github.com/SpillwaveSolutions/second-brain-core) | **0.4.1** |
+| `okf-graph-eng` | [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) | **0.9.1** |
+| `project-knowledge-capture` | [project-knowledge-capture](https://github.com/SpillwaveSolutions/project-knowledge-capture) | **0.13.0** |
+| `system-architecture-capture` | [system-architecture-capture](https://github.com/SpillwaveSolutions/system-architecture-capture) | **0.8.0** |
 | `data-engineering-knowledge-capture` | [data-engineering-knowledge-capture](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture) | **0.8.0** |
-| `research-knowledge-capture` | [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) | **0.4.0** |
+| `research-knowledge-capture` | [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) | **0.5.0** |
+| `ontology-knowledge-capture` | [ontology-knowledge-capture](https://github.com/SpillwaveSolutions/ontology-knowledge-capture) | **0.1.0** |
 | `okf-agent-graph` | [okf-agent-graph](https://github.com/SpillwaveSolutions/okf-agent-graph) | **0.8.1** |
 | `worklog` | [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd) | **0.24.14** |
 | `okf-time-series` | [okf-time-series](https://github.com/SpillwaveSolutions/okf-time-series) | **0.3.3** |
@@ -162,6 +165,7 @@ Onboarding for any host: [second-brain-core docs/ONBOARDING.md](https://github.c
 - [system-architecture-capture](https://github.com/SpillwaveSolutions/system-architecture-capture) - The what-is-running second brain.
 - [data-engineering-knowledge-capture](https://github.com/SpillwaveSolutions/data-engineering-knowledge-capture) - The data-plane second brain.
 - [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) - The research second brain. Areas, subjects, claims, evidence, findings.
+- [ontology-knowledge-capture](https://github.com/SpillwaveSolutions/ontology-knowledge-capture) - The what-terms-mean second brain. Reviewed, versioned definitions for one purpose and date.
 - [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) - Open Knowledge Format graph engine.
 - [okf-agent-graph](https://github.com/SpillwaveSolutions/okf-agent-graph) - AGER orchestrator / doer / judge / synthesizer.
 - [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd) - Visible work log. Append-only ULID JSONL plus fold.
