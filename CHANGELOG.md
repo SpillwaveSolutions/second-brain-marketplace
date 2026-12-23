@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.34 (2026-12-23)
+
+Pin ontology-knowledge-capture 0.1.1. No plugin is added or removed. The source stays pinned to its release tag and commit.
+
+- Pin **ontology-knowledge-capture 0.1.1**: the install command for missing Python packages now works with Homebrew's and Debian's Python. It makes a private environment in `~/.local/share/onkc/venv`, and `onkc` uses it when a package is missing. Tag `v0.1.1` at `9383cbe21e72aece89e4d21e667937850701d02a`.
+  - Release: [v0.1.1](https://github.com/SpillwaveSolutions/ontology-knowledge-capture/releases/tag/v0.1.1)
+- Catalog metadata **0.4.34**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The release check with no model cost passed on Claude Code, Codex and Grok Build. Eight real-model runs tested the new message, with a plan and accept rule fixed before the runs and Tech Council reviews of the plan and the results. Claude Code met every point. Codex showed the command and asked first, but its last message did not repeat the command in 3 of 4 runs. Full results and limits are in the v0.1.1 release notes.
+
 ## 0.4.33 (2026-12-22)
 
 Add ontology-knowledge-capture 0.1.0. One plugin is added and none is removed. The source is pinned to its release tag and commit.
