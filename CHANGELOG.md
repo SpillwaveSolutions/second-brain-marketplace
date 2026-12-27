@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.35 (2026-12-27)
+
+Pin ontology-knowledge-capture 0.1.2. No plugin is added or removed. The source stays pinned to its release tag and commit.
+
+- Pin **ontology-knowledge-capture 0.1.2**: a rule can replace an older one, the review document shows the claims you approve with their sources and dates, and `onkc` gives a reason instead of a member list when a listed point is open. Tag `v0.1.2` at `0240277a75bf69fb4a4432b34aea1ddd3ed5da75`.
+  - Versions sealed with 0.1.1 or earlier need a new seal and a new review before you can export them.
+  - Release: [v0.1.2](https://github.com/SpillwaveSolutions/ontology-knowledge-capture/releases/tag/v0.1.2)
+- Catalog metadata **0.4.35**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The release check with no model cost passed on Claude Code, Codex and Grok Build. Seven new requests ran three times each on Claude Code and Codex, with a plan and accept rule fixed before the runs and Tech Council reviews of the plan and the results. In the first test Codex passed and Claude Code failed one request because of an unclear message. After the correction, one repeat gave 15 of 15 rule runs and 6 of 6 ordinary runs on both. Grok Build was not tested with the new skill text. Full results and limits are in the v0.1.2 release notes.
+
 ## 0.4.34 (2026-12-23)
 
 Pin ontology-knowledge-capture 0.1.1. No plugin is added or removed. The source stays pinned to its release tag and commit.
