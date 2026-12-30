@@ -50,7 +50,7 @@ skilz install SpillwaveSolutions/content-media
 
 Claude Code caches the marketplace snapshot. `/plugin` **Available** can lag GitHub, and **In use** stays on the version you originally installed until you update.
 
-After this catalog (`0.4.35`) the foundation **Available** pins are:
+After this catalog (`0.4.36`) the foundation **Available** pins are:
 
 | Pack | Pin |
 |------|-----|
@@ -146,7 +146,7 @@ Install the engineering substrate the same way as a job pack. These pins are the
 | `research-knowledge-capture` | [research-knowledge-capture](https://github.com/SpillwaveSolutions/research-knowledge-capture) | **0.5.0** |
 | `ontology-knowledge-capture` | [ontology-knowledge-capture](https://github.com/SpillwaveSolutions/ontology-knowledge-capture) | **0.1.2** |
 | `okf-agent-graph` | [okf-agent-graph](https://github.com/SpillwaveSolutions/okf-agent-graph) | **0.8.1** |
-| `worklog` | [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd) | **0.24.14** |
+| `worklog` | [harness-handoff](https://github.com/SpillwaveSolutions/harness-handoff) | **0.25.3** |
 | `okf-time-series` | [okf-time-series](https://github.com/SpillwaveSolutions/okf-time-series) | **0.3.3** |
 | `okf-pointers` | [okf-pointers](https://github.com/SpillwaveSolutions/okf-pointers) | **0.2.0** |
 
@@ -168,7 +168,7 @@ Onboarding for any host: [second-brain-core docs/ONBOARDING.md](https://github.c
 - [ontology-knowledge-capture](https://github.com/SpillwaveSolutions/ontology-knowledge-capture) - The what-terms-mean second brain. Reviewed, versioned definitions for one purpose and date.
 - [okf-plugin](https://github.com/SpillwaveSolutions/okf-plugin) - Open Knowledge Format graph engine.
 - [okf-agent-graph](https://github.com/SpillwaveSolutions/okf-agent-graph) - AGER orchestrator / doer / judge / synthesizer.
-- [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd) - Visible work log. Append-only ULID JSONL plus fold.
+- [harness-handoff](https://github.com/SpillwaveSolutions/harness-handoff) - Visible work log. Append-only ULID JSONL plus fold.
 - [okf-time-series](https://github.com/SpillwaveSolutions/okf-time-series) - Chronological spine. Snapshot-first telemetry.
 - [okf-pointers](https://github.com/SpillwaveSolutions/okf-pointers) - Join plane. `Link` is a sibling of `TypedEdge`.
 
