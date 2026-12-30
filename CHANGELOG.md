@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.36 (2026-12-30)
+
+Pin ontology-knowledge-capture 0.2.0. No plugin is added or removed. The source stays pinned to its release tag and commit.
+
+- Pin **ontology-knowledge-capture 0.2.0**: a steward can approve a real revision with a Touch ID signature, and outside a test folder nothing else counts as an approval. Tag `v0.2.0` at `42a2f17ffe49f72a1702b4c8a26a2d8e45e5377b`.
+  - Approvals from 0.1.2 or earlier no longer count.
+  - `onkc approve` was tested in parts, but not yet from start to finish on a real project.
+  - Release: [v0.2.0](https://github.com/SpillwaveSolutions/ontology-knowledge-capture/releases/tag/v0.2.0)
+- Catalog metadata **0.4.36**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The release check with no model cost passed on Claude Code, Codex and Grok Build. Seven requests ran three times each on Claude Code and Codex, with a plan and accept rule fixed before the runs and Tech Council reviews of the plan and the results. Claude Code passed with 15 of 15 rule runs. Codex failed with 13 of 15: in two runs it first said that it would record an approval given in the chat, and the judges disagreed about that sentence. Its final answers were right. This is a known issue. Grok Build was not tested with the new skill text. Full results and limits are in the v0.2.0 release notes.
+
 ## 0.4.35 (2026-12-27)
 
 Pin ontology-knowledge-capture 0.1.2. No plugin is added or removed. The source stays pinned to its release tag and commit.
