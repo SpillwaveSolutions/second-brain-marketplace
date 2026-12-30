@@ -7,7 +7,7 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.35"
+    "version": "0.4.36"
   },
   "plugins": [
     {
@@ -180,9 +180,9 @@
     },
     {
       "name": "ontology-knowledge-capture",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/ontology-knowledge-capture", "ref": "v0.1.2", "sha": "0240277a75bf69fb4a4432b34aea1ddd3ed5da75"},
-      "description": "Ontology Knowledge Capture (ONKC). Turns DEKC and PKC evidence into a reviewed, versioned OKF ontology, answers terms for one purpose and date, and exports Turtle, OWL declarations and SHACL. First pilot release; Grok Build has a known issue.",
-      "version": "0.1.2",
+      "source": {"source": "github", "repo": "SpillwaveSolutions/ontology-knowledge-capture", "ref": "v0.2.0", "sha": "42a2f17ffe49f72a1702b4c8a26a2d8e45e5377b"},
+      "description": "Ontology Knowledge Capture (ONKC). Turns DEKC and PKC evidence into a reviewed, versioned OKF ontology, answers terms for one purpose and date, and exports Turtle, OWL declarations and SHACL. Real approvals need a Mac with Touch ID; see the known issues.",
+      "version": "0.2.0",
       "author": {"name": "Rick Hightower"},
       "homepage": "https://github.com/SpillwaveSolutions/ontology-knowledge-capture",
       "repository": "https://github.com/SpillwaveSolutions/ontology-knowledge-capture",
