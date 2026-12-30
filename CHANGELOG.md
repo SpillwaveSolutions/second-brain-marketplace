@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.36 (2026-12-30)
+## 0.4.37 (2026-12-30)
 
 Move worklog to its new home, harness-handoff, and pin 0.25.3. No plugin is added or removed. The source is pinned to its release tag and commit.
 
@@ -10,7 +10,21 @@ Move worklog to its new home, harness-handoff, and pin 0.25.3. No plugin is adde
   - After you update the plugin, run `/worklog:init` in each repository that uses worklog, and commit the result. Do not mix versions in one repository.
   - Release: [v0.25.3](https://github.com/SpillwaveSolutions/harness-handoff/releases/tag/v0.25.3)
 - `scripts/check_catalog.py` reads the repository from a `git-subdir` URL too.
+- Catalog metadata **0.4.37**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+## 0.4.36 (2026-12-30)
+
+Pin ontology-knowledge-capture 0.2.0. No plugin is added or removed. The source stays pinned to its release tag and commit.
+
+- Pin **ontology-knowledge-capture 0.2.0**: a steward can approve a real revision with a Touch ID signature, and outside a test folder nothing else counts as an approval. Tag `v0.2.0` at `42a2f17ffe49f72a1702b4c8a26a2d8e45e5377b`.
+  - Approvals from 0.1.2 or earlier no longer count.
+  - `onkc approve` was tested in parts, but not yet from start to finish on a real project.
+  - Release: [v0.2.0](https://github.com/SpillwaveSolutions/ontology-knowledge-capture/releases/tag/v0.2.0)
 - Catalog metadata **0.4.36**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
+### Methodology
+
+The release check with no model cost passed on Claude Code, Codex and Grok Build. Seven requests ran three times each on Claude Code and Codex, with a plan and accept rule fixed before the runs and Tech Council reviews of the plan and the results. Claude Code passed with 15 of 15 rule runs. Codex failed with 13 of 15: in two runs it first said that it would record an approval given in the chat, and the judges disagreed about that sentence. Its final answers were right. This is a known issue. Grok Build was not tested with the new skill text. Full results and limits are in the v0.2.0 release notes.
 
 ## 0.4.35 (2026-12-27)
 
