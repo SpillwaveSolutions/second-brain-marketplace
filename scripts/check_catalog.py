@@ -34,12 +34,21 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COPIES = ("marketplace.json", ".claude-plugin/marketplace.json")
 SEMVER = re.compile(r"^\d+\.\d+\.\d+$")
 
+GITHUB_URL = re.compile(r"^https://github\.com/([^/]+/[^/]+?)(?:\.git)?$")
+
 failures = []
 
 
 def fail(msg):
     failures.append(msg)
     print(f"FAIL {msg}")
+
+
+def source_repo(plugin):
+    """owner/repo of a `github` source, or of a GitHub `git-subdir` URL."""
+    source = plugin.get("source") or {}
+    match = GITHUB_URL.match(source.get("url") or "")
+    return source.get("repo") or (match and match.group(1))
 
 
 def check_structure():
@@ -82,8 +91,8 @@ def check_structure():
         seen.add(name)
         if not SEMVER.match(str(plugin.get("version", ""))):
             fail(f"{name} has version {plugin.get('version')!r}, expected N.N.N")
-        if not (plugin.get("source") or {}).get("repo"):
-            fail(f"{name} has no source.repo")
+        if not source_repo(plugin):
+            fail(f"{name} has no GitHub repo in its source")
 
     print(f"ok   structure: {len(plugins)} plugins, {len(COPIES)} copies checked")
     return plugins
@@ -124,7 +133,7 @@ def check_pins(plugins):
         print("warn pins: no token found, 60 requests/hour applies")
 
     for plugin in plugins:
-        name, repo = plugin["name"], plugin["source"]["repo"]
+        name, repo = plugin["name"], source_repo(plugin)
         pinned = plugin["version"]
         try:
             tag = latest_release(repo, auth)

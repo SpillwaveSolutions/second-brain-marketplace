@@ -7,7 +7,7 @@
     "url": "https://github.com/RichardHightower"
   },
   "metadata": {
-    "version": "0.4.36"
+    "version": "0.4.37"
   },
   "plugins": [
     {
@@ -204,12 +204,12 @@
     },
     {
       "name": "worklog",
-      "source": {"source": "github", "repo": "SpillwaveSolutions/wiki_ticket_sdd"},
-      "description": "WikiTicket SDD (worklog). Visible WIP. Append-only ULID events plus fold.",
-      "version": "0.24.14",
+      "source": {"source": "git-subdir", "url": "https://github.com/SpillwaveSolutions/harness-handoff.git", "path": "plugin", "ref": "v0.25.3", "sha": "2c1b369cdfe50f5f5e32c16c73559b528b1c449f"},
+      "description": "Harness Handoff (worklog). Visible WIP. Append-only ULID events plus fold.",
+      "version": "0.25.3",
       "author": {"name": "Rick Hightower"},
-      "homepage": "https://github.com/SpillwaveSolutions/wiki_ticket_sdd",
-      "repository": "https://github.com/SpillwaveSolutions/wiki_ticket_sdd",
+      "homepage": "https://github.com/SpillwaveSolutions/harness-handoff",
+      "repository": "https://github.com/SpillwaveSolutions/harness-handoff",
       "license": "MIT",
       "category": "productivity",
       "keywords": ["okf", "worklog", "foundation", "claude-code", "grok-build", "codex", "cursor"]

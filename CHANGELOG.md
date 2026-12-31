@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.37 (2026-12-30)
+
+Move worklog to its new home, harness-handoff, and pin 0.25.3. No plugin is added or removed. The source is pinned to its release tag and commit.
+
+- **worklog** now installs from [harness-handoff](https://github.com/SpillwaveSolutions/harness-handoff) instead of [wiki_ticket_sdd](https://github.com/SpillwaveSolutions/wiki_ticket_sdd). The plugin name and its commands stay the same.
+- Pin **worklog 0.25.3** (was 0.24.14). Tag `v0.25.3` at `2c1b369cdfe50f5f5e32c16c73559b528b1c449f`.
+  - The source type is `git-subdir` with path `plugin`, because the skills, commands, and hooks are in that folder of the repository.
+  - After you update the plugin, run `/worklog:init` in each repository that uses worklog, and commit the result. Do not mix versions in one repository.
+  - Release: [v0.25.3](https://github.com/SpillwaveSolutions/harness-handoff/releases/tag/v0.25.3)
+- `scripts/check_catalog.py` reads the repository from a `git-subdir` URL too.
+- Catalog metadata **0.4.37**. Root and `.claude-plugin/marketplace.json` stay in sync.
+
 ## 0.4.36 (2026-12-30)
 
 Pin ontology-knowledge-capture 0.2.0. No plugin is added or removed. The source stays pinned to its release tag and commit.
